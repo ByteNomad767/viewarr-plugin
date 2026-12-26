@@ -1,0 +1,40 @@
+{
+  "manifest": {
+    "slug": "viewarr",
+    "name": "Viewarr",
+    "description": "Fork of petebutty's Viewarr plugin that also checks streams for black screens and loops and ranks bad ones last.",
+    "author": "petebutty, ByteNomad767",
+    "license": "MIT",
+    "repo_url": "https://github.com/ByteNomad767/viewarr-plugin",
+    "registry_url": "https://github.com/ByteNomad767/viewarr-plugin",
+    "registry_name": "ByteNomad767 Viewarr fork",
+    "last_updated": "2026-12-26T02:24:48Z",
+    "latest": {
+      "version": "0.6.17",
+      "commit_sha": "83264fbbf78edb679d6bfe40d504895c7852c1b1",
+      "commit_sha_short": "83264fbb",
+      "build_timestamp": "2026-12-26T02:24:48Z",
+      "last_updated": "2026-12-26T02:24:48Z",
+      "checksum_md5": "835e0eba6c47d77effcc10373ef210cb",
+      "checksum_sha256": "698f603ea4d6163d32a2983277796d51080424cadcb5077872aa367d7a445fb4",
+      "min_dispatcharr_version": "v0.34.0",
+      "url": "https://raw.githubusercontent.com/ByteNomad767/viewarr-plugin/dispatcharr-source/viewarr-0.6.17.zip",
+      "size": 112,
+      "latest_url": "https://raw.githubusercontent.com/ByteNomad767/viewarr-plugin/dispatcharr-source/viewarr-0.6.17.zip"
+    },
+    "versions": [
+      {
+        "version": "0.6.17",
+        "commit_sha": "83264fbbf78edb679d6bfe40d504895c7852c1b1",
+        "commit_sha_short": "83264fbb",
+        "build_timestamp": "2026-12-26T02:24:48Z",
+        "last_updated": "2026-12-26T02:24:48Z",
+        "checksum_md5": "835e0eba6c47d77effcc10373ef210cb",
+        "checksum_sha256": "698f603ea4d6163d32a2983277796d51080424cadcb5077872aa367d7a445fb4",
+        "min_dispatcharr_version": "v0.34.0",
+        "url": "https://raw.githubusercontent.com/ByteNomad767/viewarr-plugin/dispatcharr-source/viewarr-0.6.17.zip",
+        "size": 112
+      }
+    ]
+  }
+}
